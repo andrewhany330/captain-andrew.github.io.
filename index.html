@@ -41,15 +41,32 @@ nav{display:flex;flex-wrap:wrap;gap:6px 20px}
 nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:6px 0}
 nav a:hover{color:var(--red)}
 .slot{border:1px dashed var(--line);border-radius:8px;padding:48px 20px;text-align:center;color:var(--muted)}
+.why{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.why h2{grid-column:1/-1;margin-bottom:12px;text-align:center;max-width:none}
+.row{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 24px;text-align:center}
+.row span{width:64px;height:64px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center;font-size:28px;margin:0 auto 16px}
+.row p{margin:8px auto 0}
+@media(max-width:700px){.why{grid-template-columns:1fr}}
+.top{max-width:1080px;margin:auto;padding:10px 24px 0;text-align:end}
+#lang{background:none;color:var(--ink);border:1px solid var(--red);border-radius:20px;padding:4px 18px;font:inherit;font-size:14px;cursor:pointer}
 </style>
 </head>
 <body>
+<div class="top"><button id="lang" type="button">عربي</button></div>
 <header><span class="brand" dir="ltr" style="display:flex;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#1d1917"/><path d="M867.7 310.6A400 400 0 1 0 867.7 769.4" fill="none" stroke="#e23b2e" stroke-width="80" stroke-linecap="round"/><path d="M350 760L540 270L730 760" fill="none" stroke="#fbf3e7" stroke-width="96" stroke-linejoin="bevel"/><g fill="#e23b2e"><rect x="270" y="572" width="540" height="42"/><rect x="300" y="522" width="56" height="142" rx="14"/><rect x="724" y="522" width="56" height="142" rx="14"/></g></svg>Captain Andrew</span><nav><a href="#about">About me</a><a href="#plans">Packages</a></nav></header>
 <main>
 <section class="hero" id="about">
 <h1>Stop going in circles.<br>Build the body you want.</h1>
 <p>I’m Captain Andrew, an online fitness coach. I help you build muscle, lose fat and get a strong, balanced physique. No hype, no magic fixes: you get a clear training and nutrition plan that fits your life, and I tell you the truth as it is. You bring the commitment, I show you the way.</p>
 <a class="btn" href="https://wa.me/201204628337?text=Hi%20Captain%20Andrew%2C%20I%27d%20like%20to%20know%20more%20about%20coaching">Message me on WhatsApp</a>
+</section>
+
+<section class="why">
+<h2>What you get when we work together</h2>
+<div class="row"><span aria-hidden="true">🍽</span><h3>Food that fits your life</h3><p>A flexible diet built around your budget and schedule.</p></div>
+<div class="row"><span aria-hidden="true">🏋</span><h3>Training that moves with you</h3><p>Your plan changes as you progress, and you learn how to train to muscle failure the right way.</p></div>
+<div class="row"><span aria-hidden="true">💬</span><h3>A coach who checks in</h3><p>Weekly or daily follow-up with me, depending on your package.</p></div>
+<div class="row"><span aria-hidden="true">💊</span><h3>Supplements without the noise</h3><p>A clear supplement plan, so you know what to take and why.</p></div>
 </section>
 
 <h2 id="plans" dir="rtl" lang="ar">اختار على قد المتابعة اللي محتاجها</h2>
@@ -84,5 +101,16 @@ nav a:hover{color:var(--red)}
 </section>
 </main>
 <footer>WhatsApp: +20 120 462 8337</footer>
+<script>
+var P=[["About me", "مين أنا"], ["Packages", "الباقات"], ["Stop going in circles.", "بطّل لف ودوران."], ["Build the body you want.", "ابني الجسم اللي عايزه."], ["Message me on WhatsApp", "كلّمني على واتساب"], ["What you get when we work together", "هتاخد إيه لما نشتغل مع بعض"], ["Food that fits your life", "أكل يمشي مع حياتك"], ["A flexible diet built around your budget and schedule.", "دايت مرن على قد ميزانيتك ومواعيدك."], ["Training that moves with you", "تمرين بيتطور معاك"], ["Your plan changes as you progress, and you learn how to train to muscle failure the right way.", "خطتك بتتغير مع تقدمك، وهتتعلم تتمرن للفشل العضلي صح."], ["A coach who checks in", "كوتش بيتابعك"], ["Weekly or daily follow-up with me, depending on your package.", "متابعة أسبوعية أو يومية معايا، حسب باقتك."], ["Supplements without the noise", "مكملات من غير دوشة"], ["A clear supplement plan, so you know what to take and why.", "خطة مكملات واضحة، تعرف تاخد إيه وليه."], ["Choose the level of follow-up you need", "اختار على قد المتابعة اللي محتاجها"], ["Train on your own", "ابدأ لوحدك"], ["Weekly follow-up", "متابعة أسبوعية"], ["Daily follow-up", "متابعة يومية"], ["EGP / 3 months", "جنيه / 3 شهور"], ["Detailed 3-month plan: nutrition, training and supplements", "خطة 3 شهور مفصلة: تغذية وتمرين ومكملات"], ["How to train to muscle failure", "طريقة تطبيق الفشل العضلي"], ["Meal-prep walkthrough", "شرح تجهيز الأكل (Meal prep)"], ["WhatsApp onboarding session", "جلسة بداية على واتساب"], ["You train independently, with no follow-up", "بتتمرن لوحدك من غير متابعة"], ["Weekly check-in with Andrew personally", "متابعة أسبوعية مع أندرو شخصياً"], ["Training plan that adapts to your progress", "خطة تمرين بتتغير مع تقدمك"], ["Supplement plan", "خطة مكملات"], ["Flexible diet based on your budget and schedule", "دايت مرن على قد ميزانيتك ومواعيدك"], ["Daily follow-up directly with Andrew", "متابعة يومية مع أندرو مباشرة"], ["Video or phone call at every diet change", "مكالمة فيديو أو تليفون مع كل تغيير في الدايت"], ["Join for 1000", "اشترك بـ1000"], ["Join for 2500", "اشترك بـ2500"], ["Join for 3500", "اشترك بـ3500"], ["Pay and join in two steps", "ادفع واشترك في خطوتين"], ["Send the package price via InstaPay to", "حوّل تمن الباقة بإنستا باي على الرقم"], ["Before you confirm, check that the name shown is", "قبل ما تأكد التحويل، اتأكد إن الاسم اللي ظاهرلك"], ["Send a screenshot of the transfer on WhatsApp to the same number, with your name and chosen package", "ابعت سكرين شوت التحويل على واتساب على نفس الرقم، واكتب اسمك والباقة"], ["Send proof of payment on WhatsApp", "ابعت إثبات الدفع على واتساب"], ["WhatsApp: +20 120 462 8337", "واتساب: ‎+20 120 462 8337"]],N=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+while(n=w.nextNode()){var t=n.nodeValue.trim();P.forEach(function(p){if(t===p[0]||t===p[1])N.push([n,p])})}
+var btn=document.getElementById('lang');
+function set(l){var i=l==='ar'?1:0;N.forEach(function(x){x[0].nodeValue=x[1][i]});
+document.documentElement.lang=l;document.documentElement.dir=i?'rtl':'ltr';
+document.querySelectorAll('[dir][lang]:not(html)').forEach(function(e){e.lang=l;e.dir=i?'rtl':'ltr'});
+btn.textContent=i?'English':'عربي';try{localStorage.setItem('lang',l)}catch(e){}}
+btn.onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar')};
+var s='en';try{s=localStorage.getItem('lang')||'en'}catch(e){}set(s);
+</script>
 </body>
 </html>
