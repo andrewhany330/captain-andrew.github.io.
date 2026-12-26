@@ -1,51 +1,59 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Captain Andrew | كوتشينج أونلاين</title>
-<meta name="claude:search" content="Arabic landing page for Captain Andrew online fitness coaching. Visitors compare three 3-month packages and contact the coach on WhatsApp, pay by InstaPay and send proof of payment. Right-to-left, beige and red.">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Lalezar&display=swap" rel="stylesheet">
+<title>Captain Andrew | Online Coaching</title>
+<meta name="claude:search" content="Landing page (English, with Arabic packages) for Captain Andrew online fitness coaching. Visitors compare three 3-month packages and contact the coach on WhatsApp, pay by InstaPay and send proof of payment. Dark with red accents.">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f0dfc8;--card:#fbf3e7;--ink:#2a2522;--red:#b8291f;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#22201f;--card:#2f2b29;--ink:#f3e7d6;--red:#ff6b5c;--on:#22201f}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#22201f;--card:#2f2b29;--ink:#f3e7d6;--red:#ff6b5c;--on:#22201f}
+:root{color-scheme:dark;--bg:#14110f;--card:#1d1917;--ink:#f6eee2;--muted:#c3b7a8;--red:#e23b2e;--line:#3a322d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *{box-sizing:border-box;margin:0}
-body{background:var(--bg);color:var(--ink);font:18px/1.8 Cairo,Tahoma,sans-serif}
-main,header,footer{max-width:1000px;margin:auto;padding:24px 20px}
-header{display:flex;justify-content:space-between;align-items:center;gap:12px}
-h1,h2,h3,.brand,.price{font-family:Lalezar,Cairo,sans-serif;font-weight:400;line-height:1.35}
-.brand{font-size:28px}
-h1{font-size:clamp(44px,9vw,88px);margin:32px 0 16px}
-h2{font-size:40px;margin:72px 0 20px}
-h3{font-size:30px}
-p{max-width:60ch}
-a.btn{display:inline-block;background:var(--red);color:var(--on);padding:10px 24px;border-radius:8px;text-decoration:none;font-weight:800;text-align:center}
-a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
-.hero a{margin-top:24px}
-.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
-.plan{background:var(--card);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:12px;border-top:8px solid var(--ink)}
-.plan.top{border-color:var(--red)}
-.price{font-size:48px;color:var(--red)}
-.price small{font:600 16px Cairo,sans-serif;color:var(--ink)}
-ul{padding-inline-start:20px;flex:1}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.9 Alexandria,Tahoma,sans-serif}
+main,header,footer{max-width:1080px;margin:auto;padding:24px}
+header{flex-wrap:wrap;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+.brand{font-weight:600;font-size:19px}
+h1,h2,h3,.price{line-height:1.4}
+h1{font-size:clamp(38px,7vw,72px);font-weight:800;margin:72px 0 24px}
+h2{font-size:clamp(26px,4vw,36px);font-weight:600;margin:96px 0 32px}
+h3{font-size:22px;font-weight:600}
+p{max-width:62ch;color:var(--muted)}
+a.btn{display:inline-block;background:var(--red);color:#14110f;padding:12px 30px;border-radius:4px;text-decoration:none;font-weight:600;text-align:center}
+a.btn:hover{filter:brightness(1.12)}
+a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hero a{margin-top:32px}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:32px 28px;display:flex;flex-direction:column;gap:20px}
+.plan.top{border:2px solid var(--red)}
+.plan .btn{background:transparent;color:var(--ink);border:1px solid var(--red)}
+.plan.top .btn{background:var(--red);color:#14110f}
+.price{font-size:46px;font-weight:800;border-bottom:1px solid var(--line);padding-bottom:16px}
+.price small{font-size:14px;font-weight:400;color:var(--muted)}
+ul,ol{padding-inline-start:20px;flex:1}
+li{margin-bottom:8px}
 li::marker{color:var(--red)}
-.news{background:var(--card);border-radius:12px;padding:28px;margin-top:72px}
-.news h2{margin:0 0 8px}
-.news a{margin-top:16px}
+.news{border-block:1px solid var(--line);padding:0 0 48px;margin-top:96px}
+.news h2{margin:48px 0 20px}
+.news a{margin-top:24px}
+footer{color:var(--muted);font-size:14px;margin-top:32px}
+nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;padding:6px 0}
+nav a:hover{color:var(--red)}
+.slot{border:1px dashed var(--line);border-radius:8px;padding:48px 20px;text-align:center;color:var(--muted)}
 </style>
 </head>
 <body>
-<header><span class="brand" dir="ltr" style="display:flex;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#1d1917"/><path d="M867.7 310.6A400 400 0 1 0 867.7 769.4" fill="none" stroke="#e23b2e" stroke-width="80" stroke-linecap="round"/><path d="M350 760L540 270L730 760" fill="none" stroke="#fbf3e7" stroke-width="96" stroke-linejoin="bevel"/><g fill="#e23b2e"><rect x="270" y="572" width="540" height="42"/><rect x="300" y="522" width="56" height="142" rx="14"/><rect x="724" y="522" width="56" height="142" rx="14"/></g></svg>Captain Andrew</span><a class="btn" href="#plans">الباقات</a></header>
+<header><span class="brand" dir="ltr" style="display:flex;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#1d1917"/><path d="M867.7 310.6A400 400 0 1 0 867.7 769.4" fill="none" stroke="#e23b2e" stroke-width="80" stroke-linecap="round"/><path d="M350 760L540 270L730 760" fill="none" stroke="#fbf3e7" stroke-width="96" stroke-linejoin="bevel"/><g fill="#e23b2e"><rect x="270" y="572" width="540" height="42"/><rect x="300" y="522" width="56" height="142" rx="14"/><rect x="724" y="522" width="56" height="142" rx="14"/></g></svg>Captain Andrew</span><nav><a href="#about">About me</a><a href="#plans">Packages</a></nav></header>
 <main>
-<section class="hero">
-<h1>بطّل لف ودوران.<br>ابني الجسم اللي عايزه.</h1>
-<p>تمرين وأكل وخطة واضحة على قدك. سواء هدفك تبني عضل أو تخس دهون، هتعرف تعمل إيه بالظبط.</p>
-<a class="btn" href="https://wa.me/201204628337?text=%D8%A3%D9%87%D9%84%D8%A7%20%D9%83%D8%A7%D8%A8%D8%AA%D9%86%20%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84%20%D8%A7%D9%84%D9%83%D9%88%D8%AA%D8%B4%D9%8A%D9%86%D8%AC">كلّمني على واتساب</a>
+<section class="hero" id="about">
+<h1>Stop going in circles.<br>Build the body you want.</h1>
+<p>I’m Captain Andrew, an online fitness coach. I help you build muscle, lose fat and get a strong, balanced physique. No hype, no magic fixes: you get a clear training and nutrition plan that fits your life, and I tell you the truth as it is. You bring the commitment, I show you the way.</p>
+<a class="btn" href="https://wa.me/201204628337?text=Hi%20Captain%20Andrew%2C%20I%27d%20like%20to%20know%20more%20about%20coaching">Message me on WhatsApp</a>
 </section>
 
-<h2 id="plans">اختار على قد المتابعة اللي محتاجها</h2>
-<div class="plans">
+<h2 id="plans" dir="rtl" lang="ar">اختار على قد المتابعة اللي محتاجها</h2>
+<div class="plans" dir="rtl" lang="ar">
 <article class="plan">
 <h3>ابدأ لوحدك</h3>
 <div class="price">1000 <small>جنيه / 3 شهور</small></div>
@@ -60,21 +68,21 @@ li::marker{color:var(--red)}
 </article>
 <article class="plan top">
 <h3>متابعة يومية</h3>
-<div class="price">4000 <small>جنيه / 3 شهور</small></div>
+<div class="price">3500 <small>جنيه / 3 شهور</small></div>
 <ul><li>متابعة يومية مع أندرو مباشرة</li><li>مكالمة فيديو أو تليفون مع كل تغيير في الدايت</li><li>خطة تمرين بتتغير مع تقدمك</li><li>خطة مكملات</li><li>دايت مرن على قد ميزانيتك ومواعيدك</li></ul>
-<a class="btn" href="https://wa.me/201204628337?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%204000">اشترك بـ4000</a>
+<a class="btn" href="https://wa.me/201204628337?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%203500">اشترك بـ3500</a>
 </article>
 </div>
 
 <section class="news">
-<h2>ادفع واشترك في خطوتين</h2>
+<h2>Pay and join in two steps</h2>
 <ol>
-<li>حوّل تمن الباقة بإنستا باي على الرقم <strong dir="ltr">01204628337</strong><br>قبل ما تأكد التحويل، اتأكد إن الاسم اللي ظاهرلك: <strong dir="ltr">Andrew H*** F***** G*****</strong></li>
-<li>ابعت سكرين شوت التحويل على واتساب على نفس الرقم، واكتب اسمك والباقة اللي اخترتها</li>
+<li>Send the package price via InstaPay to <strong>01204628337</strong><br>Before you confirm, check that the name shown is <strong>Andrew H*** F***** G*****</strong></li>
+<li>Send a screenshot of the transfer on WhatsApp to the same number, with your name and chosen package</li>
 </ol>
-<a class="btn" href="https://wa.me/201204628337?text=%D8%A3%D9%86%D8%A7%20%D8%AD%D9%88%D9%84%D8%AA%20%D8%B9%D9%84%D9%89%20%D8%A5%D9%86%D8%B3%D8%AA%D8%A7%20%D8%A8%D8%A7%D9%8A%D8%8C%20%D9%88%D9%87%D8%A8%D8%B9%D8%AA%20%D8%A7%D9%84%D8%B3%D9%83%D8%B1%D9%8A%D9%86%20%D8%B4%D9%88%D8%AA">ابعت إثبات الدفع على واتساب</a>
+<a class="btn" href="https://wa.me/201204628337?text=I%27ve%20paid%20via%20InstaPay%20and%20I%27m%20sending%20the%20screenshot">Send proof of payment on WhatsApp</a>
 </section>
 </main>
-<footer>واتساب: <span dir="ltr">+20 120 462 8337</span></footer>
+<footer>WhatsApp: +20 120 462 8337</footer>
 </body>
 </html>
