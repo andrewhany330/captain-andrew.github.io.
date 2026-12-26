@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Captain Andrew | Online Coaching</title>
-<meta name="claude:search" content="Landing page (English, with Arabic packages) for Captain Andrew online fitness coaching. Visitors compare three 3-month packages and contact the coach on WhatsApp, pay by InstaPay and send proof of payment. Dark with red accents.">
+<meta name="claude:search" content="Landing page in English and Arabic for Captain Andrew online fitness coaching. Visitors compare three 3-month packages and contact the coach on WhatsApp, pay by InstaPay and send proof of payment. Dark with red accents.">
 <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#14110f;--card:#1d1917;--ink:#f6eee2;--muted:#c3b7a8;--red:#e23b2e;--line:#3a322d;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -49,15 +49,52 @@ nav a:hover{color:var(--red)}
 @media(max-width:700px){.why{grid-template-columns:1fr}}
 .top{max-width:1080px;margin:auto;padding:10px 24px 0;text-align:end}
 #lang{background:none;color:var(--ink);border:1px solid var(--red);border-radius:20px;padding:4px 18px;font:inherit;font-size:14px;cursor:pointer}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;align-items:start}
+.shots img{width:100%;border-radius:8px;border:1px solid var(--line)}
+#terms{background:var(--card);color:var(--ink);border:1px solid var(--red);border-radius:8px;padding:28px;width:min(520px,92vw);max-height:90vh;margin:auto}
+#terms::backdrop{background:rgba(0,0,0,.85)}
+#terms h2{margin:12px 0;font-size:26px}
+#terms p{font-size:15px;margin-bottom:12px}
+#terms .warn{color:var(--red)}
+#terms label{display:flex;gap:10px;align-items:start;margin:16px 0;font-size:15px}
+#ok{width:20px;height:20px;accent-color:var(--red);flex:none;margin-top:4px}
+#tlang{background:none;border:0;color:var(--muted);font:inherit;font-size:13px;cursor:pointer;padding:0}
+#go{width:100%;background:var(--red);color:#14110f;border:0;border-radius:4px;padding:14px;font:inherit;font-weight:600;cursor:pointer}
+#go:disabled{opacity:.4;cursor:not-allowed}
+a.btn,#go,#lang,nav a{transition:transform .15s,filter .2s,color .2s}
+a.btn:hover,#lang:hover,nav a:hover{transform:translateY(-2px)}
+a.btn:active,#go:not(:disabled):active,#lang:active,nav a:active{transform:scale(.93)}
+.plan,.row{transition:transform .25s,border-color .25s}
+.plan:hover,.row:hover{transform:translateY(-6px);border-color:var(--red)}
+h2{scroll-margin-top:24px}
+.arrive{animation:arrive 1.2s ease-out}
+@keyframes arrive{0%,40%{box-shadow:0 0 0 3px var(--red)}100%{box-shadow:0 0 0 3px transparent}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
+.plans{grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
+.plan{border-radius:16px;padding:28px 22px;gap:18px}
+.plan h3,.plan .price{text-align:center}
+.plan h3{min-height:2.8em;display:grid;place-items:center}
+.plan .price small{display:block}
+.plan ul{list-style:none;padding:0;flex:1}
+.plan li{position:relative;padding-inline-start:26px;margin-bottom:12px;font-size:15px}
+.plan li::before{content:"✓";position:absolute;inset-inline-start:0;color:var(--red);font-weight:800}
+.plan .btn{width:100%}
+@media(max-width:860px){.plans{grid-template-columns:1fr;max-width:440px;margin-inline:auto}.plan h3{min-height:0}}
+#cf{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:20px 0}
+#cf label{display:flex;flex-direction:column;font-size:14px}
+#cf input,#cf select,#cf button{font:inherit;padding:10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+#cf button{background:var(--red);color:#14110f;font-weight:600;cursor:pointer;align-self:end}
+#cr{font-size:20px;color:var(--ink);margin-bottom:12px}
+[hidden]{display:none!important}
 </style>
 </head>
 <body>
 <div class="top"><button id="lang" type="button">عربي</button></div>
-<header><span class="brand" dir="ltr" style="display:flex;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#1d1917"/><path d="M867.7 310.6A400 400 0 1 0 867.7 769.4" fill="none" stroke="#e23b2e" stroke-width="80" stroke-linecap="round"/><path d="M350 760L540 270L730 760" fill="none" stroke="#fbf3e7" stroke-width="96" stroke-linejoin="bevel"/><g fill="#e23b2e"><rect x="270" y="572" width="540" height="42"/><rect x="300" y="522" width="56" height="142" rx="14"/><rect x="724" y="522" width="56" height="142" rx="14"/></g></svg>Captain Andrew</span><nav><a href="#about">About me</a><a href="#plans">Packages</a></nav></header>
+<header><span class="brand" dir="ltr" style="display:flex;align-items:center;gap:10px"><svg width="56" height="56" viewBox="0 0 1080 1080" aria-hidden="true"><rect width="1080" height="1080" rx="540" fill="#1d1917"/><path d="M867.7 310.6A400 400 0 1 0 867.7 769.4" fill="none" stroke="#e23b2e" stroke-width="80" stroke-linecap="round"/><path d="M350 760L540 270L730 760" fill="none" stroke="#fbf3e7" stroke-width="96" stroke-linejoin="bevel"/><g fill="#e23b2e"><rect x="270" y="572" width="540" height="42"/><rect x="300" y="522" width="56" height="142" rx="14"/><rect x="724" y="522" width="56" height="142" rx="14"/></g></svg>Captain Andrew</span><nav><a href="#about">About me</a><a href="#plans">Packages</a><a href="#feedback">Feedback</a><a href="#calc">Calculator</a></nav></header>
 <main>
 <section class="hero" id="about">
-<h1>Stop going in circles.<br>Build the body you want.</h1>
-<p>I’m Captain Andrew, an online fitness coach. I help you build muscle, lose fat and get a strong, balanced physique. No hype, no magic fixes: you get a clear training and nutrition plan that fits your life, and I tell you the truth as it is. You bring the commitment, I show you the way.</p>
+<h1>Stop spinning your wheels.<br>Build the body you want.</h1>
+<p>I’m Captain Andrew, an online fitness coach. I help you build muscle, lose fat and get a strong, balanced physique. No hype, no magic fixes: you get a clear training and nutrition plan that fits your life, and I’ll tell you the truth as it is. You bring the commitment, and I’ll show you the way.</p>
 <a class="btn" href="https://wa.me/201204628337?text=Hi%20Captain%20Andrew%2C%20I%27d%20like%20to%20know%20more%20about%20coaching">Message me on WhatsApp</a>
 </section>
 
@@ -65,8 +102,16 @@ nav a:hover{color:var(--red)}
 <h2>What you get when we work together</h2>
 <div class="row"><span aria-hidden="true">🍽</span><h3>Food that fits your life</h3><p>A flexible diet built around your budget and schedule.</p></div>
 <div class="row"><span aria-hidden="true">🏋</span><h3>Training that moves with you</h3><p>Your plan changes as you progress, and you learn how to train to muscle failure the right way.</p></div>
-<div class="row"><span aria-hidden="true">💬</span><h3>A coach who checks in</h3><p>Weekly or daily follow-up with me, depending on your package.</p></div>
+<div class="row"><span aria-hidden="true">💬</span><h3>A coach who checks in</h3><p>Weekly or daily follow-up with me, included in two of the three packages.</p></div>
 <div class="row"><span aria-hidden="true">💊</span><h3>Supplements without the noise</h3><p>A clear supplement plan, so you know what to take and why.</p></div>
+</section>
+
+<section id="calc">
+<h2>Calorie calculator</h2>
+<p>For healthy adults 18+. Not for pregnancy, breastfeeding, a chronic condition or a history of eating disorders: see a doctor first.</p>
+<form id="cf"><label><span>Sex</span><select id="cs"><option value="m">Male</option><option value="f">Female</option></select></label><label><span>Age</span><input id="ca" type="number" inputmode="numeric" min="18" max="80" required></label><label><span>Weight (kg)</span><input id="cw" type="number" inputmode="numeric" min="40" max="200" required></label><label><span>Height (cm)</span><input id="ch" type="number" inputmode="numeric" min="130" max="220" required></label><label><span>Activity</span><select id="cx"><option value="1.2">Little or no exercise</option><option value="1.375">Training 1–3 days a week</option><option value="1.55">Training 3–5 days a week</option><option value="1.725">Training 6–7 days a week</option></select></label><label><span>Goal</span><select id="cg"><option value="0.8">Lose fat</option><option value="1">Maintain</option><option value="1.1">Build muscle</option></select></label><button>Calculate</button></form>
+<p id="cr" aria-live="polite"></p>
+<a class="btn" id="cwa" target="_blank" rel="noopener" hidden>Send my result to Captain Andrew</a>
 </section>
 
 <h2 id="plans" dir="rtl" lang="ar">اختار على قد المتابعة اللي محتاجها</h2>
@@ -86,31 +131,68 @@ nav a:hover{color:var(--red)}
 <article class="plan top">
 <h3>متابعة يومية</h3>
 <div class="price">3500 <small>جنيه / 3 شهور</small></div>
-<ul><li>متابعة يومية مع أندرو مباشرة</li><li>مكالمة فيديو أو تليفون مع كل تغيير في الدايت</li><li>خطة تمرين بتتغير مع تقدمك</li><li>خطة مكملات</li><li>دايت مرن على قد ميزانيتك ومواعيدك</li></ul>
+<ul><li>متابعة يومية مع أندرو مباشرة</li><li>مكالمة فيديو أو تليفون مع أندرو عند كل تغيير في الدايت</li><li>خطة تمرين بتتغير مع تقدمك</li><li>خطة مكملات</li><li>دايت مرن على قد ميزانيتك ومواعيدك</li></ul>
 <a class="btn" href="https://wa.me/201204628337?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A8%D8%A7%D9%82%D8%A9%203500">اشترك بـ3500</a>
 </article>
 </div>
 
+<section id="feedback">
+<h2>Feedback</h2>
+<div class="shots"><img src="feedback1.jpg" alt="Client feedback 1" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"><img src="feedback2.jpg" alt="Client feedback 2" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"><img src="feedback3.jpg" alt="Client feedback 3" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"><img src="feedback4.jpg" alt="Client feedback 4" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"><img src="feedback5.jpg" alt="Client feedback 5" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"><img src="feedback6.jpg" alt="Client feedback 6" onload="document.getElementById('soon').hidden=true" onerror="this.remove()"></div>
+<p id="soon">Client screenshots coming soon.</p>
+</section>
+
 <section class="news">
 <h2>Pay and join in two steps</h2>
 <ol>
-<li>Send the package price via InstaPay to <strong>01204628337</strong><br>Before you confirm, check that the name shown is <strong>Andrew H*** F***** G*****</strong></li>
+<li>Send the package fee via InstaPay to <strong>01204628337</strong><br>Before you confirm, check that the name shown is <strong>Andrew H*** F***** G*****</strong></li>
 <li>Send a screenshot of the transfer on WhatsApp to the same number, with your name and chosen package</li>
 </ol>
-<a class="btn" href="https://wa.me/201204628337?text=I%27ve%20paid%20via%20InstaPay%20and%20I%27m%20sending%20the%20screenshot">Send proof of payment on WhatsApp</a>
+<a class="btn" href="https://wa.me/201204628337?text=I%27ve%20paid%20via%20InstaPay%20and%20I%27m%20sending%20the%20screenshot.%20I%20have%20read%20and%20agree%20to%20the%20terms.">Send proof of payment on WhatsApp</a>
 </section>
 </main>
 <footer>WhatsApp: +20 120 462 8337</footer>
+<dialog id="terms">
+<button type="button" id="tlang">عربي / English</button>
+<h2>Terms and conditions</h2>
+<p>When you pay and join any Captain Andrew package, you confirm that you have read, understood and accepted these terms. Every package lasts 3 months, and results differ from person to person depending on effort, consistency and how closely you follow your nutrition and training plans. Once you have received your plan and started coaching, your payment is non-refundable. You agree to follow the program and to raise any concern directly with Captain Andrew.</p>
+<p class="warn">The only exception: you can get a refund if it is proven that Captain Andrew failed to deliver the services included in your package.</p>
+<p>Deposits paid through Instagram or WhatsApp are non-refundable.</p>
+<label><input type="checkbox" id="ok"> <span>I have read and agree to the terms above.</span></label>
+<button type="button" id="go" disabled>Agree and continue</button>
+</dialog>
 <script>
-var P=[["About me", "مين أنا"], ["Packages", "الباقات"], ["Stop going in circles.", "بطّل لف ودوران."], ["Build the body you want.", "ابني الجسم اللي عايزه."], ["Message me on WhatsApp", "كلّمني على واتساب"], ["What you get when we work together", "هتاخد إيه لما نشتغل مع بعض"], ["Food that fits your life", "أكل يمشي مع حياتك"], ["A flexible diet built around your budget and schedule.", "دايت مرن على قد ميزانيتك ومواعيدك."], ["Training that moves with you", "تمرين بيتطور معاك"], ["Your plan changes as you progress, and you learn how to train to muscle failure the right way.", "خطتك بتتغير مع تقدمك، وهتتعلم تتمرن للفشل العضلي صح."], ["A coach who checks in", "كوتش بيتابعك"], ["Weekly or daily follow-up with me, depending on your package.", "متابعة أسبوعية أو يومية معايا، حسب باقتك."], ["Supplements without the noise", "مكملات من غير دوشة"], ["A clear supplement plan, so you know what to take and why.", "خطة مكملات واضحة، تعرف تاخد إيه وليه."], ["Choose the level of follow-up you need", "اختار على قد المتابعة اللي محتاجها"], ["Train on your own", "ابدأ لوحدك"], ["Weekly follow-up", "متابعة أسبوعية"], ["Daily follow-up", "متابعة يومية"], ["EGP / 3 months", "جنيه / 3 شهور"], ["Detailed 3-month plan: nutrition, training and supplements", "خطة 3 شهور مفصلة: تغذية وتمرين ومكملات"], ["How to train to muscle failure", "طريقة تطبيق الفشل العضلي"], ["Meal-prep walkthrough", "شرح تجهيز الأكل (Meal prep)"], ["WhatsApp onboarding session", "جلسة بداية على واتساب"], ["You train independently, with no follow-up", "بتتمرن لوحدك من غير متابعة"], ["Weekly check-in with Andrew personally", "متابعة أسبوعية مع أندرو شخصياً"], ["Training plan that adapts to your progress", "خطة تمرين بتتغير مع تقدمك"], ["Supplement plan", "خطة مكملات"], ["Flexible diet based on your budget and schedule", "دايت مرن على قد ميزانيتك ومواعيدك"], ["Daily follow-up directly with Andrew", "متابعة يومية مع أندرو مباشرة"], ["Video or phone call at every diet change", "مكالمة فيديو أو تليفون مع كل تغيير في الدايت"], ["Join for 1000", "اشترك بـ1000"], ["Join for 2500", "اشترك بـ2500"], ["Join for 3500", "اشترك بـ3500"], ["Pay and join in two steps", "ادفع واشترك في خطوتين"], ["Send the package price via InstaPay to", "حوّل تمن الباقة بإنستا باي على الرقم"], ["Before you confirm, check that the name shown is", "قبل ما تأكد التحويل، اتأكد إن الاسم اللي ظاهرلك"], ["Send a screenshot of the transfer on WhatsApp to the same number, with your name and chosen package", "ابعت سكرين شوت التحويل على واتساب على نفس الرقم، واكتب اسمك والباقة"], ["Send proof of payment on WhatsApp", "ابعت إثبات الدفع على واتساب"], ["WhatsApp: +20 120 462 8337", "واتساب: ‎+20 120 462 8337"]],N=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+var P=[["Calculator", "حاسبة السعرات"], ["Calorie calculator", "احسب سعراتك"], ["For healthy adults 18+. Not for pregnancy, breastfeeding, a chronic condition or a history of eating disorders: see a doctor first.", "للأصحاء من سن 18 سنة. لو في حمل أو رضاعة أو مرض مزمن أو تاريخ مع اضطرابات الأكل، ارجع لدكتور الأول."], ["Sex", "النوع"], ["Male", "ذكر"], ["Female", "أنثى"], ["Age", "السن"], ["Weight (kg)", "الوزن (كجم)"], ["Height (cm)", "الطول (سم)"], ["Activity", "النشاط"], ["Little or no exercise", "من غير تمرين تقريباً"], ["Training 1–3 days a week", "تمرين من 1 لـ3 أيام في الأسبوع"], ["Training 3–5 days a week", "تمرين من 3 لـ5 أيام في الأسبوع"], ["Training 6–7 days a week", "تمرين من 6 لـ7 أيام في الأسبوع"], ["Goal", "الهدف"], ["Lose fat", "تنزّل دهون"], ["Maintain", "تثبّت وزنك"], ["Build muscle", "تبني عضل"], ["Calculate", "احسب"], ["Send my result to Captain Andrew", "ابعت نتيجتك للكابتن"], ["Feedback", "آراء العملاء"], ["Client screenshots coming soon.", "سكرين شوتات العملاء قريباً."], ["Terms and conditions", "الشروط والأحكام"], ["When you pay and join any Captain Andrew package, you confirm that you have read, understood and accepted these terms. Every package lasts 3 months, and results differ from person to person depending on effort, consistency and how closely you follow your nutrition and training plans. Once you have received your plan and started coaching, your payment is non-refundable. You agree to follow the program and to raise any concern directly with Captain Andrew.", "لما تدفع وتشترك في أي باقة من باقات كابتن أندرو، فإنت بتأكد إنك قريت الشروط دي وفهمتها ووافقت عليها. مدة كل باقة 3 شهور، والنتايج بتختلف من شخص للتاني حسب المجهود والاستمرارية والالتزام بخطة الأكل والتمرين. بعد ما تستلم خطتك وتبدأ المتابعة، الفلوس مش بترجع. وإنت بتلتزم بالبرنامج، ولو عندك أي ملاحظة تبلغ كابتن أندرو مباشرة."], ["The only exception: you can get a refund if it is proven that Captain Andrew failed to deliver the services included in your package.", "الاستثناء الوحيد: تقدر تسترد فلوسك لو ثبت إن كابتن أندرو ماقدمش الخدمات المتفق عليها في باقتك."], ["Deposits paid through Instagram or WhatsApp are non-refundable.", "أي عربون مدفوع عن طريق إنستجرام أو واتساب مش بيترد."], ["I have read and agree to the terms above.", "قريت الشروط اللي فوق وموافق عليها."], ["Agree and continue", "موافق، كمّل"], ["I’m Captain Andrew, an online fitness coach. I help you build muscle, lose fat and get a strong, balanced physique. No hype, no magic fixes: you get a clear training and nutrition plan that fits your life, and I’ll tell you the truth as it is. You bring the commitment, and I’ll show you the way.", "أنا كابتن أندرو، كوتش فيتنس أونلاين. شغلتي إني أساعدك تبني عضل، وتنزّل دهون، وتوصل لجسم قوي ومتناسق. مش هبيعلك وهم ولا حلول سحرية: هديك خطة تمرين وأكل واضحة تمشي مع حياتك، وأقولك الحقيقة زي ما هي. إنت عليك الالتزام، وأنا عليا أوريك الطريق."], ["Tell me what you think", "قولّي رأيك"], ["Send it on WhatsApp", "ابعته على واتساب"], ["About me", "مين أنا"], ["Packages", "الباقات"], ["Stop spinning your wheels.", "بطّل لف ودوران."], ["Build the body you want.", "ابني الجسم اللي عايزه."], ["Message me on WhatsApp", "كلّمني على واتساب"], ["What you get when we work together", "هتاخد إيه لما نشتغل مع بعض؟"], ["Food that fits your life", "أكل يمشي مع حياتك"], ["A flexible diet built around your budget and schedule.", "دايت مرن على قد ميزانيتك ومواعيدك."], ["Training that moves with you", "تمرين بيتطور معاك"], ["Your plan changes as you progress, and you learn how to train to muscle failure the right way.", "خطتك بتتغير مع تقدمك، وهتتعلم توصل للفشل العضلي صح."], ["A coach who checks in", "كوتش بيتابعك"], ["Weekly or daily follow-up with me, included in two of the three packages.", "متابعة أسبوعية أو يومية معايا، في باقتين من التلاتة."], ["Supplements without the noise", "مكملات من غير دوشة"], ["A clear supplement plan, so you know what to take and why.", "خطة مكملات واضحة، تعرف تاخد إيه وليه."], ["Choose the level of follow-up you need", "اختار على قد المتابعة اللي محتاجها"], ["Train on your own", "ابدأ لوحدك"], ["Weekly follow-up", "متابعة أسبوعية"], ["Daily follow-up", "متابعة يومية"], ["EGP / 3 months", "جنيه / 3 شهور"], ["Detailed 3-month plan: nutrition, training and supplements", "خطة 3 شهور مفصلة: تغذية وتمرين ومكملات"], ["How to train to muscle failure", "طريقة تطبيق الفشل العضلي"], ["Meal-prep walkthrough", "شرح تجهيز الأكل (Meal prep)"], ["WhatsApp onboarding session", "جلسة بداية على واتساب"], ["Self-guided training, with no follow-up", "بتتمرن لوحدك من غير متابعة"], ["Personal weekly check-in with Andrew", "متابعة أسبوعية مع أندرو شخصياً"], ["Training plan that adapts to your progress", "خطة تمرين بتتغير مع تقدمك"], ["Supplement plan", "خطة مكملات"], ["Flexible diet based on your budget and schedule", "دايت مرن على قد ميزانيتك ومواعيدك"], ["Daily follow-up directly with Andrew", "متابعة يومية مع أندرو مباشرة"], ["Video or phone call with Andrew at every diet change", "مكالمة فيديو أو تليفون مع أندرو عند كل تغيير في الدايت"], ["Join for EGP 1000", "اشترك بـ1000"], ["Join for EGP 2500", "اشترك بـ2500"], ["Join for EGP 3500", "اشترك بـ3500"], ["Pay and join in two steps", "ادفع واشترك في خطوتين"], ["Send the package fee via InstaPay to", "حوّل تمن الباقة بإنستا باي على الرقم"], ["Before you confirm, check that the name shown is", "قبل ما تأكد التحويل، اتأكد إن الاسم اللي ظاهرلك"], ["Send a screenshot of the transfer on WhatsApp to the same number, with your name and chosen package", "ابعت سكرين شوت التحويل على واتساب على نفس الرقم، واكتب اسمك والباقة"], ["Send proof of payment on WhatsApp", "ابعت إثبات الدفع على واتساب"], ["WhatsApp: +20 120 462 8337", "واتساب: ‎+20 120 462 8337"]],N=[],w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
 while(n=w.nextNode()){var t=n.nodeValue.trim();P.forEach(function(p){if(t===p[0]||t===p[1])N.push([n,p])})}
 var btn=document.getElementById('lang');
-function set(l){var i=l==='ar'?1:0;N.forEach(function(x){x[0].nodeValue=x[1][i]});
+function set(l){var i=l==='ar'?1:0;N.forEach(function(x){var v=x[0].nodeValue;x[0].nodeValue=v.replace(v.trim(),function(){return x[1][i]})});
 document.documentElement.lang=l;document.documentElement.dir=i?'rtl':'ltr';
 document.querySelectorAll('[dir][lang]:not(html)').forEach(function(e){e.lang=l;e.dir=i?'rtl':'ltr'});
 btn.textContent=i?'English':'عربي';try{localStorage.setItem('lang',l)}catch(e){}}
 btn.onclick=function(){set(document.documentElement.lang==='ar'?'en':'ar')};
 var s='en';try{s=localStorage.getItem('lang')||'en'}catch(e){}set(s);
+var d=document.getElementById('terms'),ok=document.getElementById('ok'),go=document.getElementById('go');
+document.getElementById('tlang').onclick=btn.onclick;
+ok.checked=false;ok.onchange=function(){go.disabled=!ok.checked};
+go.onclick=function(){d.close('yes')};
+d.addEventListener('cancel',function(ev){ev.preventDefault()});
+d.addEventListener('close',function(){if(d.returnValue!=='yes')d.showModal()});
+d.showModal();
+document.querySelectorAll('nav a').forEach(function(a){a.addEventListener('click',function(ev){
+var t=document.getElementById(a.getAttribute('href').slice(1));if(!t)return;ev.preventDefault();
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+t.scrollIntoView({behavior:calm?'auto':'smooth',block:'start'});
+t.classList.remove('arrive');void t.offsetWidth;t.classList.add('arrive');});});
+</script>
+<script>
+(function(){var g=function(i){return document.getElementById(i)},res;
+function show(){if(!res)return;var ar=document.documentElement.lang==='ar';
+g('cr').textContent=ar?'احتياجك التقريبي: '+res.k+' سعر حراري و'+res.p+' جم بروتين في اليوم. دي نقطة بداية مش خطة.':'Your estimate: about '+res.k+' kcal and '+res.p+' g protein a day. It is a starting point, not a plan.';
+g('cwa').href='https://wa.me/201204628337?text='+encodeURIComponent((ar?'يا كابتن، نتيجتي من الحاسبة: ':'Captain, my calculator result: ')+res.k+' kcal, '+res.p+' g protein');g('cwa').hidden=false}
+g('cf').onsubmit=function(e){e.preventDefault();var w=+g('cw').value,h=+g('ch').value,a=+g('ca').value,m=g('cs').value==='m';
+var k=(10*w+6.25*h-5*a+(m?5:-161))*+g('cx').value*+g('cg').value;
+res={k:Math.round(Math.max(k,m?1500:1200)/10)*10,p:Math.round(Math.min(w,25*h*h/10000)*1.8)};show()};
+new MutationObserver(show).observe(document.documentElement,{attributes:true,attributeFilter:['lang']})})();
 </script>
 </body>
 </html>
