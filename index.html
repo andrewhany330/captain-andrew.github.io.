@@ -238,6 +238,19 @@ a.btn,.acts a.btn,.pop .send,.pop a.btn,#go,#cf button,#af button{color:#fff}
 .plans .plan:nth-child(2){border:1px solid #b32a1f}
 .plans .plan:nth-child(1) h3{color:var(--ink)}
 .plans .plan:nth-child(2) h3{color:#ff8a78}
+.plans .plan.top{border:2px solid #d9ac4b;background:linear-gradient(170deg,#33270f,#12100b 55%);box-shadow:0 0 32px rgba(217,172,75,.3)}
+.plans .plan.top:hover{border-color:#f3d58a}
+.plans .plan.top h3,.plans .plan.top .price,.plans .plan.top li::before{color:#f3d58a}
+.plans .plan.top::before,.plans .plan.top .btn{background:linear-gradient(110deg,#f7e2a6,#d4a94f 45%,#a87b2c);color:#171208;border:0}
+.plans .plan:nth-child(1):not(.top){border:2px solid #c07f4a;background:linear-gradient(170deg,#2e1c10,#12100b 55%);box-shadow:0 0 22px rgba(192,127,74,.22)}
+.plans .plan:nth-child(1) h3,.plans .plan:nth-child(1) .price,.plans .plan:nth-child(1) li::before{color:#e0a06a}
+.plans .plan:nth-child(1) .btn{background:linear-gradient(110deg,#f0bd8c,#c07f4a 45%,#8a5228);color:#1a0f07;border:0}
+.plans .plan:nth-child(2):not(.top){border:2px solid #b9c0c9;background:linear-gradient(170deg,#262a30,#12100b 55%);box-shadow:0 0 22px rgba(185,192,201,.22)}
+.plans .plan:nth-child(2) h3,.plans .plan:nth-child(2) .price,.plans .plan:nth-child(2) li::before{color:#dfe4ea}
+.plans .plan:nth-child(2) .btn{background:linear-gradient(110deg,#f4f6f8,#c3c9d1 45%,#8d949d);color:#14161a;border:0}
+.plans .plan:nth-child(2){position:relative}
+.plans .plan:nth-child(2)::before{content:"Recommended";position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:linear-gradient(110deg,#f4f6f8,#c3c9d1 45%,#8d949d);color:#14161a;font-weight:800;font-size:14px;line-height:1.5;padding:3px 20px;border-radius:20px;white-space:nowrap}
+html[lang=ar] .plans .plan:nth-child(2)::before{content:"بننصح بيها"}
 </style>
 </head>
 <body>
