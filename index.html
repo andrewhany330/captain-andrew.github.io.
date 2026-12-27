@@ -251,6 +251,7 @@ a.btn,.acts a.btn,.pop .send,.pop a.btn,#go,#cf button,#af button{color:#fff}
 .plans .plan:nth-child(2){position:relative}
 .plans .plan:nth-child(2)::before{content:"Recommended";position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:linear-gradient(110deg,#f4f6f8,#c3c9d1 45%,#8d949d);color:#14161a;font-weight:800;font-size:14px;line-height:1.5;padding:3px 20px;border-radius:20px;white-space:nowrap}
 html[lang=ar] .plans .plan:nth-child(2)::before{content:"بننصح بيها"}
+header{position:static}
 </style>
 </head>
 <body>
@@ -458,7 +459,7 @@ var a=document.createElement('a');a.href='https://wa.me/201204628337?text='+enco
 </script>
 <script>
 (function(){var h=document.querySelector('header'),els=document.querySelectorAll('section,h2');
-function pad(){els.forEach(function(e){e.style.scrollMarginTop=(h.offsetHeight+12)+'px'})}
+function pad(){els.forEach(function(e){e.style.scrollMarginTop='12px'})}
 pad();addEventListener('resize',pad);addEventListener('load',pad);
 if(!('IntersectionObserver' in window))return;
 var o=new IntersectionObserver(function(x){x.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');o.unobserve(e.target)}})});
