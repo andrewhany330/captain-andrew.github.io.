@@ -252,6 +252,10 @@ a.btn,.acts a.btn,.pop .send,.pop a.btn,#go,#cf button,#af button{color:#fff}
 .plans .plan:nth-child(2)::before{content:"Recommended";position:absolute;top:-16px;left:50%;transform:translateX(-50%);background:linear-gradient(110deg,#f4f6f8,#c3c9d1 45%,#8d949d);color:#14161a;font-weight:800;font-size:14px;line-height:1.5;padding:3px 20px;border-radius:20px;white-space:nowrap}
 html[lang=ar] .plans .plan:nth-child(2)::before{content:"بننصح بيها"}
 header{position:static}
+#sale{background:linear-gradient(90deg,#8f1711,#e23b2e,#8f1711);color:#fff;text-align:center;font-weight:600;font-size:15px;padding:10px 16px}
+#sale b{display:inline-block;direction:ltr;font-size:20px;font-variant-numeric:tabular-nums;margin-inline:8px}
+.was{text-align:center;margin-bottom:-12px;font-size:20px;color:var(--muted)}
+.was span{display:inline-block;background:#e23b2e;color:#fff;font-size:13px;font-weight:800;border-radius:20px;padding:0 12px;margin-inline-start:10px}
 </style>
 </head>
 <body>
@@ -464,6 +468,20 @@ pad();addEventListener('resize',pad);addEventListener('load',pad);
 if(!('IntersectionObserver' in window))return;
 var o=new IntersectionObserver(function(x){x.forEach(function(e){if(e.isIntersecting){e.target.classList.add('seen');o.unobserve(e.target)}})});
 document.querySelectorAll('main>section:not(.hero),#plans,.plans').forEach(function(e){e.classList.add('reveal');o.observe(e)})})();
+</script>
+<script>
+(function(){var end=new Date('2027-01-01T00:00:00+02:00').getTime();
+if(Date.now()>=end)return;
+var bar=document.createElement('div');bar.id='sale';bar.setAttribute('role','timer');document.body.insertBefore(bar,document.body.firstChild);
+var cards=[].slice.call(document.querySelectorAll('.plan')),list=[[cards[1],2500,2125],[cards[2],3500,2975]];
+list.forEach(function(x){var w=document.createElement('div');w.className='was';w.innerHTML='<s>'+x[1]+'</s><span></span>';x[0].insertBefore(w,x[0].querySelector('.price'));x.push(w)});
+function prices(on){var ar=document.documentElement.lang==='ar';list.forEach(function(x){var v=on?x[2]:x[1];x[0].querySelector('.price').firstChild.nodeValue=v+' ';x[0].querySelector('a.btn').firstChild.nodeValue=(ar?'اشترك بـ':'Join for EGP ')+v;x[3].lastChild.textContent=ar?'خصم 15%':'15% OFF';x[3].hidden=!on})}
+function two(n){return (n<10?'0':'')+n}
+function tick(){var l=end-Date.now();if(l<=0){clearInterval(timer);mo.disconnect();bar.remove();prices(false);return}
+var ar=document.documentElement.lang==='ar',t=Math.floor(l/1000),d=Math.floor(t/86400),c=two(Math.floor(t%86400/3600))+':'+two(Math.floor(t%3600/60))+':'+two(t%60);
+bar.innerHTML=(ar?'خصم 15% على Silver وVIP ينتهي خلال':'15% off Silver and VIP ends in')+' <b>'+d+(ar?' يوم ':'d ')+c+'</b>'}
+var mo=new MutationObserver(function(){prices(true);tick()});mo.observe(document.documentElement,{attributes:true,attributeFilter:['lang']});
+var timer=setInterval(tick,1000);prices(true);tick()})();
 </script>
 </body>
 </html>
